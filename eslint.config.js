@@ -127,10 +127,7 @@ const configs = [
       "prefer-rest-params": "error",
       "prefer-spread": "error",
       "require-await": "error",
-      // The `u` or `v` flag cause problems when dealing with non-ascii characters
-      // https://github.com/prettier/prettier/pull/18453
-      // https://github.com/prettier/prettier/pull/18455
-      "require-unicode-regexp": "off",
+      "require-unicode-regexp": "error",
       "symbol-description": "error",
       yoda: [
         "error",
